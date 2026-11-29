@@ -14,7 +14,6 @@ import {
 } from "lucide-react";
 
 const impulseGallery = [
-  { src: "/images/impulse/impulse-paper-cutting.jpg", title: "Paper Cutting" },
   {
     src: "/images/impulse/impulse-certificate.jpg",
     title: "Certificate of Achievement",
