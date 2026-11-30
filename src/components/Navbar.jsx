@@ -47,7 +47,7 @@ export default function Navbar() {
             {/* Desktop Resume Button */}
             <div className="hidden lg:flex items-center">
               <a
-                href="../public/Ayush_Kumar_Resume.pdf"
+                href="/Ayush_Kumar_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-cyan-400/40 text-cyan-300 text-sm font-semibold hover:bg-cyan-400 hover:text-[#050B18] hover:border-cyan-400 transition-all duration-300"
